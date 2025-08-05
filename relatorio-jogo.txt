@@ -1,0 +1,39 @@
+Relatório do Trabalho - Jogo ZINF
+
+*Descrição:
+ O projeto consiste no desenvolvimento do jogo ZINF(zelda inf) proposto,porém com o tema da aventura e costumização de ONE PIECE.
+o jogo propoe uma aventura em 2d,onde vc controla luffy que deve passar pelas fases derrotando os monstros,coletando itens,
+até encontrar o tesouro (ONE PIECE),que será o final do jogo.
+
+*Elementos do Jogo:
+-Mapa: representado por arquivos.
+-Jogador: armazenado em uma estrutura Jogador guarda posição, vida, pontuação,entre outros.
+-Itens: representados por uma estrutura Item que guarda posição, tipo (fruta ou vida) 
+-Inimigos: também representados por estrutura Inimigo com posição, direção e estado (ativo/inativo).
+-Sprites: imagens carregadas via Raylib para representar visualmente todos os elementos (jogador, inimigos, itens, ataque, etc).
+
+*Implementação da Interação
+-Movimentação: jogador e inimigos se movimentam conforme regras de colisão com o mapa.
+-Ataque: jogador pode ativar o ataque com efeito de sprite, que dura um tempo limitado, e pode causar dano nos inimigos dentro da área de ataque.
+-Itens: ao tocar em um item ativo, o jogador coleta e o item desaparece, com efeitos na vida ou na capacidade de ataque. (se tiver vida cheia apenas consome,proposital)
+-Dano: ao encostar em inimigos, o jogador perde vida e fica invulnerável por um curto período.
+-Fases: ao derrotar todos inimigos de uma fase, o jogador avança para a próxima.
+-Ranking: pontuação final do jogador é salva ao finalizar o jogo ou apenas sair do meio da partida pelo menu pausa.
+
+*Funções principais:
+(com nome autoexplicativos para não gerar confusão)
+-CarregarFase .
+-PosicaoJogador .
+-Movimenta_jogador e MovimentaInimigos.
+-ataque e AtualizaEDesenhaAtaque — controlam o ataque do jogador.
+-Item_pego 
+-verificadano — checa dano sofrido pelo jogador.
+-carregar_ranking, OrdenarRanking, inserirNoRanking, salvarRankingEmArquivo — funções para gerenciar o ranking.
+-Funções de desenho e outras para interface e telas do jogo.
+
+*COMO JOGAR:
+Executando o programa,aparecerá o menu com as opções: iniciar,ver ranking,sair do jogo (controle pelas setas e de ENTER).
+Ao iniciar digite seu nome e aperte (ENTER). Para se movimentar use as setas ou (A W S D). Se coletou a fruta,
+conseguira atacar apertando (BARRA ESPAÇO). Itens do chapeu do luffy regeneram vida perdidas.
+Enquanto a fruta te da o poder de ataque e ao encostar em inimigos,perde-se vida.
+Aperte (ESC) para o menu pausa,e digite 1 ou 2 conforme pede a instrução.

@@ -1,0 +1,16 @@
+PJ          PP M   V   P
+PPPP PP  MPPPPP        P
+M     MPPPPP  PPP      P
+      P                P
+      P E   PPPP       P
+      PPPPPP         PPP
+        VPPPPP  PPPMPPPP
+PPPPPP  PPPPPPP   PPPPPP
+   VPP  PPP            P
+  PP   PPP            PP
+  PP  P         PPPP   P
+  PP  P PPPPPP   M     P
+  PP  P   PPPP    M    P
+M       PPPPPPM        P
+PPPPPPP PPPPPPPP        
+PPPP        PPPPP  PPPPP
